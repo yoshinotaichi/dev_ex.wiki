@@ -7,4 +7,4 @@
 - Cherry
 - Durian
 
-Apple https://apple.com
+[Apple](https://apple.com)
